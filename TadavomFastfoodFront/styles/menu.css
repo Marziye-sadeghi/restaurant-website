@@ -1,0 +1,50 @@
+﻿body {
+    background-color: #131313;
+    color: #e5e2e1;
+    font-family: 'Vazirmatn', sans-serif;
+    scroll-behavior: smooth;
+    min-height: max(884px, 100dvh);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.gallery-frame {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+    .gallery-frame::after {
+        content: '';
+        position: absolute;
+        inset: 8px;
+        border: 1px solid rgba(242, 202, 80, 0.2);
+        pointer-events: none;
+        transition: all 0.3s ease;
+    }
+
+    .gallery-frame:hover::after {
+        inset: 12px;
+        border-color: rgba(242, 202, 80, 0.5);
+    }
+
+.sticky-nav-active {
+    color: #f2ca50;
+    border-bottom: 2px solid #f2ca50;
+}
+
+.glass-header {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}}

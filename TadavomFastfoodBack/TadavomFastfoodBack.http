@@ -1,0 +1,6 @@
+@TadavomFastfoodBack_HostAddress = http://localhost:5157
+
+GET {{TadavomFastfoodBack_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

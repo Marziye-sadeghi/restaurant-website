@@ -1,0 +1,45 @@
+﻿*, ::before, ::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #131313;
+    color: #e5e2e1;
+    font-family: 'Vazir', sans-serif;
+}
+
+.gallery-frame {
+    position: relative;
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s ease;
+}
+
+    .gallery-frame::after {
+        content: '';
+        position: absolute;
+        inset: 8px;
+        border: 1px solid rgba(242, 202, 80, 0.2);
+        pointer-events: none;
+    }
+
+.backdrop-blur-nav {
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+#mobile-drawer {
+    transition: transform 0.3s ease-in-out;
+}
+
+    #mobile-drawer.translate-x-full {
+        transform: translateX(100%);
+    }
+
+    #mobile-drawer.translate-x-0 {
+        transform: translateX(0);
+    }
